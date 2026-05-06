@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="Happy Birthday Website - Ahella">
+    <meta name="description" content="A beautiful birthday celebration website for Ahella">
+    <title>عيد ميلاد سعيد - Ahella Birthday</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- Confetti Animation Container -->
+    <div class="confetti-container" id="confetti"></div>
+    
+    <!-- Floating Particles Background -->
+    <div class="particles-background">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <div id="wrapper">
+        <!-- Flags -->
+        <div class="flag__birthday">
+            <img src="./images/1.png" alt="Birthday Flag Left" width="350" class="flag__left">
+            <img src="./images/1.png" alt="Birthday Flag Right" width="350" class="flag__right">
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <div class="left">
+                <div class="title">
+                    <h1 class="happy">
+                        <span style="--t: 4s;">H</span>
+                        <span style="--t: 4.2s;">a</span>
+                        <span style="--t: 4.4s;">p</span>
+                        <span style="--t: 4.6s;">p</span>
+                        <span style="--t: 4.8s;">y</span>
+                    </h1>
+                    <h1 class="birthday">
+                        <span style="--t: 5s;">B</span>
+                        <span style="--t: 5.2s;">i</span>
+                        <span style="--t: 5.4s;">r</span>
+                        <span style="--t: 5.6s;">t</span>
+                        <span style="--t: 5.8s;">h</span>
+                        <span style="--t: 6s;">d</span>
+                        <span style="--t: 6.2s;">a</span>
+                        <span style="--t: 6.4s;">y</span>
+                    </h1>
+                    <div class="hat">
+                        <img src="./images/hat.png" alt="Birthday Hat" width="130">
+                    </div>
+                </div>
+
+                <div class="date__of__birth">
+                    <span></span>
+                </div>
+
+                <div class="btn">
+                    <button id="btn__letter" class="btn-letter-primary">
+                        <div class="mail">
+                           click here
+                            <i class="fa-regular fa-envelope"></i>
+                        </div>
+                    </button>
+                    <button id="btn__chocolate" class="btn-chocolate-primary">
+                        <div class="chocolate-btn">
+                           click here also 
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <div class="right">
+                <div class="box__account">
+                    <div class="image">
+                        <img src="images/unnamed.png" alt="Birthday Girl">
+                    </div>
+                    <div class="name">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>Dear Ahella</span>
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="balloon_one">
+                        <img width="100px" src="./images/balloon1.png" alt="Balloon 1">
+                    </div>
+                    <div class="balloon_two">
+                        <img width="100px" src="./images/balloon2.png" alt="Balloon 2">
+                    </div>
+                </div>
+
+                <!-- Rotating Circle Text -->
+                <div class="cricle">
+                    <div class="text__cricle">
+                        <span style="--i: 1;">h</span>
+                        <span style="--i: 2;">a</span>
+                        <span style="--i: 3;">p</span>
+                        <span style="--i: 4;">p</span>
+                        <span style="--i: 5;">y</span>
+                        <span style="--i: 6;">-</span>
+                        <span style="--i: 7;">b</span>
+                        <span style="--i: 8;">i</span>
+                        <span style="--i: 9;">r</span>
+                        <span style="--i: 10;">t</span>
+                        <span style="--i: 11;">h</span>
+                        <span style="--i: 12;">d</span>
+                        <span style="--i: 13;">a</span>
+                        <span style="--i: 14;">y</span>
+                        <span style="--i: 15;">-</span>
+                    </div>
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="decorate_star star1" style="--t: 15s;"></div>
+        <div class="decorate_star star2" style="--t: 15.2s;"></div>
+        <div class="decorate_star star3" style="--t: 15.4s;"></div>
+        <div class="decorate_star star4" style="--t: 15.6s;"></div>
+        <div class="decorate_star star5" style="--t: 15.8s;"></div>
+
+        <div class="decorate_flower--one" style="--t: 15s;">
+            <img width="20" src="./images/decorate_flower.png" alt="Flower 1">
+        </div>
+        <div class="decorate_flower--two" style="--t: 15.3s;">
+            <img width="20" src="./images/decorate_flower.png" alt="Flower 2">
+        </div>
+        <div class="decorate_flower--three" style="--t: 15.6s;">
+            <img width="20" src="./images/decorate_flower.png" alt="Flower 3">
+        </div>
+
+        <div class="decorate_bottom">
+            <img src="./images/decorate.png" alt="Bottom Decoration" width="100">
+        </div>
+
+        <div class="smiley__icon">
+            <img src="./images/smiley_icon.png" alt="Smiley Icon" width="100">
+        </div>
+
+        <!-- Chocolate Modal -->
+        <div class="boxChocolate">
+            <i class="fa-solid fa-xmark close-chocolate"></i>
+            <div class="chocolate-container">
+                <h2 class="chocolate-title">Special Chocolate Collection</h2>
+                <div class="chocolate-grid">
+                    <div class="chocolate-item">
+                        <div class="chocolate-image" style="background: linear-gradient(135deg, #8B4513, #D2691E);">
+                            <img src="images/milka.avif" alt="Milky Chocolate" class="chocolate-product-image">
+                        </div>
+                        <h3>Milky</h3>
+                        <p>Smooth & Creamy</p>
+                    </div>
+                    <div class="chocolate-item">
+                        <div class="chocolate-image" style="background: linear-gradient(135deg, #654321, #8B4513);">
+                            <img src="images/snickers.webp" alt="Milky Chocolate" class="chocolate-product-image">
+                            
+                        </div>
+                        <h3>Snickers</h3>
+                        <p>Nuts & Caramel</p>
+                    </div>
+                    <div class="chocolate-item">
+                        <div class="chocolate-image" style="background: linear-gradient(135deg, #4B0082, #8B008B);">
+                            <img src="images/cadbury.jpg" alt="Milky Chocolate" class="chocolate-product-image">
+                            
+                        </div>
+                        <h3>Cadbury</h3>
+                        <p>Rich & Delicious</p>
+                    </div>
+                    <div class="chocolate-item">
+                        <div class="chocolate-image" style="background: linear-gradient(135deg, #FF6347, #DC143C);">
+                            <img src="images/kitkat.avif" alt="Milky Chocolate" class="chocolate-product-image">
+                           
+                        </div>
+                        <h3>KitKat</h3>
+                        <p>Crispy Wafer</p>
+                    </div>
+                    <div class="chocolate-item">
+                        <div class="chocolate-image" style="background: linear-gradient(135deg, #FFD700, #FFA500);">
+                            <img src="images/Ferrero.avif" alt="Milky Chocolate" class="chocolate-product-image">
+                            
+                        </div>
+                        <h3>Ferrero</h3>
+                        <p>Golden Hazelnut</p>
+                    </div>
+                    <div class="chocolate-item">
+                        <div class="chocolate-image" style="background: linear-gradient(135deg, #8B4513, #A0522D);">
+                            <img src="images/mars.webp" alt="Milky Chocolate" class="chocolate-product-image">
+                            
+                        </div>
+                        <h3>Mars</h3>
+                        <p>Sweet & Chewy</p>
+                    </div>
+                </div>
+                <div class="chocolate-message">
+                    <p>متحشيش منهم كتير عشان هتتخني 23 كيلو زياده وانت مش ناقصه الصراحه</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Letter Modal -->
+        <div class="boxMail">
+            <i class="fa-solid fa-xmark close-mail"></i>
+            <div class="boxMail-container">
+                <div class="card1">
+                    <div class="userImg">
+                        <img src="images/unnamed.webp" alt="User Image">
+                    </div>
+                    <h4 class="username">To: Ahella 💖<span class="underline"></span></h4>
+                    <h3>Happy Birthday</h3>
+                    <div class="imageCute">
+                        <img src="images/heart.png" alt="heart" style="width: 80px; height: auto;">
+                    </div>
+                </div>
+                <div class="card2">
+                    <div class="card2-content">
+                        <h3>To You!</h3>
+                        <h2>Happy birthday ya Ahella.
+بصراحة كده أنا مش فاهم ازاي حد زيك كبر سنة كمان ولسه مستحملة نفسك لحد دلوقتي. إنجاز يحترم.
+كنت زمان عادي بالنسبالي، بس مع الوقت بقيتي صداع مزمن… أخت يعني غصب عني.
+أتمنى السنة دي تبطلي دراما شوية، وتحاولي تبقي إنسانة طبيعية (لو ده ممكن أصلاً).
+ولو عندك مشاكل… غالباً انتي السبب فيها، بس ماشي ممكن أسمعك لما أبقى فاضي.
+المهم يعني، حققي أحلامك أو على الأقل متعكننيش وإنتي بتحاولي.
+وآه، متزعليش… ده أقصى حب ممكن يطلع مني ليكي.
+                        </h2>
+                        <div class="imageCute2">
+                            <img src="images/heart.png" alt="Cute Anime Girl" style="width: 60px; height: auto;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sound Toggle Button -->
+    <div class="sound-toggle">
+        <button id="sound-btn" title="Toggle Sound">
+            <i class="fas fa-volume-up"></i>
+        </button>
+    </div>
+
+    <!-- Hidden Audio Element -->
+    <audio id="birthday-music" loop>
+        <source src="كبر الجحش وصار حمار ( حصرياً ) 2025 [SD5DsJ87ByE].webm" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
